@@ -394,16 +394,8 @@ JSON
       "hop_count": 0,
       "parent_name": "100.73.112.26",
       "parent_ip": "100.73.112.26",
-      "upstream": {
-        "type": "root",
-        "wan_ip": "100.73.112.26"
-      },
-      "downstream": {
-        "total_count": 7,
-        "wireless_count": 6,
-        "wired_count": 0,
-        "vpn_count": 1
-      }
+      "upstream": { "type": "root", "wan_ip": "100.73.112.26" },
+      "downstream": { "total_count": 7, "wireless_count": 6, "wired_count": 0, "vpn_count": 1 }
     },
     {
       "id": "node_50DA9E569A10",
@@ -425,12 +417,7 @@ JSON
         "tx_bitrate": 1921.5,
         "parent_bssid": "B8:60:61:7D:E9:BB"
       },
-      "downstream": {
-        "total_count": 4,
-        "wireless_count": 2,
-        "wired_count": 2,
-        "vpn_count": 0
-      }
+      "downstream": { "total_count": 4, "wireless_count": 2, "wired_count": 2, "vpn_count": 0 }
     }
   ],
   "clients": [
@@ -439,13 +426,8 @@ JSON
       "hostname": "Cecilia-Laptop",
       "node_id": "ac",
       "ip": "192.168.16.197",
-      "ips": [
-        "192.168.16.197",
-        "169.254.58.167"
-      ],
-      "ip6": [
-        "fe80::e2ac:2f0b:1f7a:fcd8"
-      ],
+      "ips": ["192.168.16.197", "169.254.58.167"],
+      "ip6": ["fe80::e2ac:2f0b:1f7a:fcd8"],
       "access_type": "wireless",
       "band": "5G",
       "ssid": "NATCAP_9D91",

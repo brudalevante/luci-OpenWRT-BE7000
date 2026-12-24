@@ -4,7 +4,16 @@ const assert = require('assert');
 const fs = require('fs');
 const path = require('path');
 const source = fs.readFileSync(path.join(__dirname, '../htdocs/luci-static/resources/view/fakemesh/topology.js'), 'utf8');
-const view = new Function('view', 'rpc', source)({ extend: value => value }, { declare: () => () => {} });
+let request;
+const view = new Function('view', 'rpc', source)({ extend: value => value }, { declare: options => {
+	request = options;
+	return () => {};
+} });
+const acl = JSON.parse(fs.readFileSync(path.join(__dirname, '../root/usr/share/rpcd/acl.d/luci-app-fakemesh.json'), 'utf8'));
+assert.strictEqual(request.object, 'luci.fakemesh');
+assert.strictEqual(request.method, 'get_topology_view');
+assert(acl['luci-app-fakemesh'].read.ubus[request.object].includes(request.method));
+assert(!acl.unauthenticated.read.ubus[request.object].includes(request.method));
 
 function check(nodes, expectedParents) {
 	const root = view.buildNodeTree(nodes);
@@ -55,10 +64,24 @@ assert.strictEqual(view.formatLastActive(86400), '1 days ago');
 assert.strictEqual(view.formatLastActive(90000), '1d 1h ago');
 assert.strictEqual(view.formatLastActive(-1), '-');
 assert.strictEqual(view.formatLastActive(null), '-');
+
+// formatBytes & formatBitrate tests
+assert.strictEqual(view.formatBytes(0), '0 B');
+assert.strictEqual(view.formatBytes(1024), '1.0 KiB');
+assert.strictEqual(view.formatBytes(1048576), '1.0 MiB');
+assert.strictEqual(view.formatBytes(1073741824), '1.00 GiB');
+assert.strictEqual(view.formatBitrate(866.70000000000005), '866.7 Mbps');
+assert.strictEqual(view.formatBitrate(2401.9000000000001), '2401.9 Mbps');
+assert.strictEqual(view.formatBitrate(1201), '1201 Mbps');
+assert.strictEqual(view.formatBitrate(0), '-');
+assert.strictEqual(view.formatBitrate(null), '-');
 // Modal title translation regression tests
 let modalTitle = null;
 global.ui = {
-	showModal: function(title) { modalTitle = title; },
+	showModal: function(title) {
+		modalTitle = Array.isArray(title) ? title.join('') : title;
+		return { parentNode: { addEventListener: function() {} } };
+	},
 	hideModal: function() {}
 };
 global._ = function(s) {
@@ -118,4 +141,4 @@ for (const id of poMsgids) {
 	assert(codeStrings.has(id), 'Unused translation in PO: ' + id);
 }
 
-console.log('9 frontend topology regression tests passed');
+console.log('10 frontend topology regression tests passed');

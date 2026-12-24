@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: luci-app-fakemesh\n"
-"PO-Revision-Date: 2026-10-16 00:00+0000\n"
-"Last-Translator: Automatically generated\n"
+"PO-Revision-Date: 2026-12-24 14:00+0100\n"
+"Last-Translator: Spanish Translation\n"
 "Language-Team: Spanish\n"
 "Language: es\n"
 "MIME-Version: 1.0\n"
@@ -10,7 +10,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 
 msgid "Mesh"
-msgstr "Red Mesh"
+msgstr "Mesh"
 
 msgid "FakeMesh"
 msgstr "FakeMesh"
@@ -22,19 +22,22 @@ msgid "Configure the FakeMesh overlay network."
 msgstr "Configura la red superpuesta FakeMesh."
 
 msgid "Enable"
-msgstr "Habilitar"
+msgstr "Activar"
 
 msgid "Mesh ID"
-msgstr "ID de Mesh"
+msgstr "Mesh ID"
 
 msgid "Key"
 msgstr "Clave"
 
 msgid "No configured radio supports this backhaul band."
-msgstr "Ningún radio configurado soporta esta banda de backhaul."
+msgstr "Ninguna radio configurada admite esta banda de retorno."
+
+msgid "6 GHz and WPA3-SAE require a passphrase between 8 and 63 characters."
+msgstr "La banda de 6 GHz y WPA3-SAE requieren una contraseña de entre 8 y 63 caracteres."
 
 msgid "Leave empty if encryption is not required."
-msgstr "Déjelo vacío si no se requiere cifrado."
+msgstr "Déjalo vacío si no se necesita cifrado."
 
 msgid "Band"
 msgstr "Banda"
@@ -49,13 +52,13 @@ msgid "Role"
 msgstr "Rol"
 
 msgid "Use the gateway router as the controller and all other nodes as agents."
-msgstr "Utilice el router gateway como controlador y todos los demás nodos como agentes."
+msgstr "Usa el router principal como controlador y todos los demás nodos como satélites."
 
 msgid "Wired AP (Ethernet backhaul)"
-msgstr "AP cableado (backhaul Ethernet)"
+msgstr "AP cableado (retorno por Ethernet)"
 
 msgid "Agent (Wi-Fi backhaul)"
-msgstr "Agente (backhaul Wi‑Fi)"
+msgstr "Satélite (retorno por Wi-Fi)"
 
 msgid "Controller (AC)"
 msgstr "Controlador (AC)"
@@ -70,10 +73,10 @@ msgid "Sync Configuration"
 msgstr "Sincronizar configuración"
 
 msgid "Sync configuration from the controller."
-msgstr "Sincronizar la configuración desde el controlador."
+msgstr "Sincroniza la configuración desde el controlador."
 
 msgid "Band Steering Helper"
-msgstr "Asistente de selección de banda"
+msgstr "Ayuda de selección de banda"
 
 msgid "None"
 msgstr "Ninguno"
@@ -88,16 +91,16 @@ msgid "Disable Fronthaul"
 msgstr "Desactivar Fronthaul"
 
 msgid "Disable this node's fronthaul Wi-Fi so other AP nodes cannot connect through it."
-msgstr "Desactive el Wi‑Fi de fronthaul de este nodo para que otros nodos AP no puedan conectarse a través de él."
+msgstr "Desactiva el Wi-Fi Fronthaul de este nodo para que otros AP no puedan conectarse a través de él."
 
 msgid "Wireless Management"
-msgstr "Gestión inalámbrica"
+msgstr "Administración inalámbrica"
 
 msgid "Managed by the controller; read-only on AP nodes."
-msgstr "Gestionado por el controlador; de solo lectura en los nodos AP."
+msgstr "Administrado por el controlador; solo lectura en los nodos AP."
 
 msgid "<abbr title=\"Extended Service Set Identifier\">ESSID</abbr>"
-msgstr "<abbr title=\"Identificador extendido del conjunto de servicio\">ESSID</abbr>"
+msgstr "<abbr title=\"Identificador ampliado del conjunto de servicios\">ESSID</abbr>"
 
 msgid "Encryption"
 msgstr "Cifrado"
@@ -126,6 +129,9 @@ msgstr "2G+5G"
 msgid "2G+5G+6G"
 msgstr "2G+5G+6G"
 
+msgid "2G+6G"
+msgstr "2G+6G"
+
 msgid "5G+6G"
 msgstr "5G+6G"
 
@@ -135,35 +141,14 @@ msgstr "6G"
 msgid "Topology"
 msgstr "Topología"
 
-msgid "FakeMesh Network Topology"
-msgstr "Topología de la red FakeMesh"
-
-msgid "Visual hierarchy of FakeMesh controller, agent nodes, and connected terminal devices."
-msgstr "Jerarquía visual del controlador FakeMesh, los nodos agentes y los dispositivos terminales conectados."
-
-msgid "FakeMesh ID"
-msgstr "ID de FakeMesh"
-
-msgid "Not Configured"
-msgstr "No configurado"
-
 msgid "Wireless Mesh"
-msgstr "Mesh inalámbrico"
-
-msgid "Cascade Hop"
-msgstr "Nivel en cascada"
+msgstr "Mesh inalámbrica"
 
 msgid "Mesh Nodes"
 msgstr "Nodos Mesh"
 
-msgid "Agents"
-msgstr "Agentes"
-
 msgid "Total Clients"
 msgstr "Clientes totales"
-
-msgid "5G / 2.4G / Wired / VPN"
-msgstr "5G / 2.4G / Cableado / VPN"
 
 msgid "VPN"
 msgstr "VPN"
@@ -171,11 +156,11 @@ msgstr "VPN"
 msgid "Wired"
 msgstr "Cableado"
 
-msgid "Realtime Traffic"
-msgstr "Tráfico en tiempo real"
+msgid "Total rate (2 s average)"
+msgstr "Velocidad total (media de 2 s)"
 
 msgid "Search by Hostname, IP, MAC..."
-msgstr "Buscar por nombre, IP, MAC..."
+msgstr "Buscar por nombre de equipo, IP o MAC..."
 
 msgid "All Clients"
 msgstr "Todos los clientes"
@@ -190,7 +175,7 @@ msgid "Client Details"
 msgstr "Detalles del cliente"
 
 msgid "Hostname"
-msgstr "Nombre de host"
+msgstr "Nombre del equipo"
 
 msgid "IP Address"
 msgstr "Dirección IP"
@@ -202,19 +187,16 @@ msgid "Hardware Model"
 msgstr "Modelo de hardware"
 
 msgid "Uptime"
-msgstr "Tiempo de actividad"
+msgstr "Tiempo activo"
 
 msgid "Backhaul Link"
-msgstr "Enlace de backhaul"
+msgstr "Enlace de retorno"
 
 msgid "Wired Ethernet"
 msgstr "Ethernet cableado"
 
-msgid "Root Gateway"
-msgstr "Gateway raíz"
-
 msgid "Mesh BSSID"
-msgstr "BSSID del Mesh"
+msgstr "BSSID Mesh"
 
 msgid "Open Web Admin"
 msgstr "Abrir administración web"
@@ -232,13 +214,13 @@ msgid "Access Mode"
 msgstr "Modo de acceso"
 
 msgid "Wi-Fi Signal"
-msgstr "Señal Wi‑Fi"
+msgstr "Señal Wi-Fi"
 
 msgid "PHY Rate"
 msgstr "Velocidad PHY"
 
-msgid "Realtime Speed"
-msgstr "Velocidad en tiempo real"
+msgid "Average speed (2 s)"
+msgstr "Velocidad media (2 s)"
 
 msgid "Total Traffic"
 msgstr "Tráfico total"
@@ -249,38 +231,17 @@ msgstr "LAN"
 msgid "Devices"
 msgstr "Dispositivos"
 
-msgid "Manage"
-msgstr "Gestionar"
-
-msgid "Hop Cascade Nodes"
-msgstr "Nodos en cascada"
-
 msgid "Sub-nodes"
 msgstr "Subnodos"
 
 msgid "No matching devices"
 msgstr "No hay dispositivos coincidentes"
 
-msgid "No FakeMesh nodes detected. Please verify FakeMesh configuration."
-msgstr "No se detectaron nodos FakeMesh. Verifique la configuración de FakeMesh."
-
-msgid "Internet Gateway"
-msgstr "Puerta de enlace a Internet"
-
-msgid "Backhaul Links"
-msgstr "Enlaces de backhaul"
-
-msgid "Single Gateway"
-msgstr "Gateway único"
-
 msgid "Wired AP"
 msgstr "AP cableado"
 
 msgid "Cascade Hops"
 msgstr "Saltos en cascada"
-
-msgid "Mesh Connected"
-msgstr "Mesh conectado"
 
 msgid "Primary"
 msgstr "Principal"
@@ -292,61 +253,31 @@ msgid "IPv4 Addresses"
 msgstr "Direcciones IPv4"
 
 msgid "Minimap View"
-msgstr "Vista minimapa"
+msgstr "Vista de mapa reducido"
 
 msgid "Expanded View"
 msgstr "Vista ampliada"
 
 msgid "Upstream Node"
-msgstr "Nodo ascendente"
-
-msgid "Node Details & Connected Devices"
-msgstr "Detalles del nodo y dispositivos conectados"
+msgstr "Nodo superior"
 
 msgid "Connected Devices on this Node"
-msgstr "Dispositivos conectados en este nodo"
-
-msgid "Click any node to zoom in and inspect connected terminals"
-msgstr "Haga clic en cualquier nodo para acercar e inspeccionar los terminales conectados"
+msgstr "Dispositivos conectados a este nodo"
 
 msgid "No terminal devices currently connected to this node."
-msgstr "No hay dispositivos terminales conectados actualmente a este nodo."
-
-msgid "View Full Node Specs"
-msgstr "Ver especificaciones completas del nodo"
-
-msgid "Currently Selected"
-msgstr "Seleccionado actualmente"
+msgstr "No hay dispositivos conectados a este nodo."
 
 msgid "Upstream"
-msgstr "Ascendente"
-
-msgid "IP"
-msgstr "IP"
-
-msgid "Model"
-msgstr "Modelo"
-
-msgid "Click to Inspect"
-msgstr "Haga clic para inspeccionar"
-
-msgid "Click any node in minimap above to switch inspection"
-msgstr "Haga clic en cualquier nodo del minimapa arriba para cambiar la inspección"
+msgstr "Superior"
 
 msgid "Click to inspect upstream node"
-msgstr "Haga clic para inspeccionar el nodo ascendente"
+msgstr "Haz clic para ver el nodo superior"
 
 msgid "Role & Status"
 msgstr "Rol y estado"
 
-msgid "Click any client to view deep details"
-msgstr "Haga clic en cualquier cliente para ver detalles en profundidad"
-
 msgid "Agent Node"
-msgstr "Nodo agente"
-
-msgid "Root Node"
-msgstr "Nodo raíz"
+msgstr "Nodo satélite"
 
 msgid "Hop %d"
 msgstr "Salto %d"
@@ -354,35 +285,92 @@ msgstr "Salto %d"
 msgid "This Device"
 msgstr "Este dispositivo"
 
-msgid "Current Device (This Node)"
-msgstr "Dispositivo actual (este nodo)"
-
-msgid "Local Device"
-msgstr "Dispositivo local"
-
 msgid "Last Active"
 msgstr "Última actividad"
 
 msgid "Just now"
-msgstr "Justo ahora"
+msgstr "Ahora mismo"
 
 msgid "%d seconds ago"
-msgstr "hace %d segundos"
+msgstr "Hace %d segundos"
 
 msgid "%dm %ds ago"
-msgstr "hace %d m %d s"
+msgstr "Hace %d m %d s"
 
 msgid "%d minutes ago"
-msgstr "hace %d minutos"
+msgstr "Hace %d minutos"
 
 msgid "%dh %dm ago"
-msgstr "hace %d h %d m"
+msgstr "Hace %d h %d m"
 
 msgid "%d hours ago"
-msgstr "hace %d horas"
+msgstr "Hace %d horas"
 
 msgid "%dd %dh ago"
-msgstr "hace %d d %d h"
+msgstr "Hace %d d %d h"
 
 msgid "%d days ago"
-msgstr "hace %d días"
+msgstr "Hace %d días"
+
+msgid "Last successful refresh"
+msgstr "Última actualización correcta"
+
+msgid "Refresh failed; showing the last successful snapshot."
+msgstr "Error al actualizar; se muestra la última instantánea correcta."
+
+msgid "Topology refresh failed."
+msgstr "Error al actualizar la topología."
+
+msgid "This device is no longer present in the latest topology."
+msgstr "Este dispositivo ya no aparece en la topología más reciente."
+
+msgid "Unknown link"
+msgstr "Enlace desconocido"
+
+msgid "Offline"
+msgstr "Desconectado"
+
+msgid "Mesh Node"
+msgstr "Nodo Mesh"
+
+msgid "Standalone"
+msgstr "Independiente"
+
+msgid "Online"
+msgstr "En línea"
+
+msgid "Network Topology"
+msgstr "Topología de red"
+
+msgid "FakeMesh is disabled"
+msgstr "FakeMesh está desactivado"
+
+msgid "Showing only this device and its clients."
+msgstr "Solo se muestran este dispositivo y sus clientes."
+
+msgid "Controller unavailable. Showing only this device and its clients."
+msgstr "Controlador no disponible. Solo se muestran este dispositivo y sus clientes."
+
+msgid "This device is not listed by the controller yet."
+msgstr "El controlador todavía no ha incluido este dispositivo en su lista."
+
+msgid "No other mesh nodes detected."
+msgstr "No se han detectado otros nodos Mesh."
+
+msgid "Node offline. Client information is unavailable."
+msgstr "Nodo desconectado. La información de los clientes no está disponible."
+
+msgid "Select a node to view its clients."
+msgstr "Selecciona un nodo para ver sus clientes."
+
+msgid "View on map"
+msgstr "Volver al mapa"
+
+msgid "Local Clients"
+msgstr "Clientes locales"
+
+msgid "Retrying automatically…"
+msgstr "Reintentando automáticamente…"
+
+msgid "Clear search"
+msgstr "Borrar búsqueda"
